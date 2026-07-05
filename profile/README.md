@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agenticemail.dev">Website</a> ·
   <a href="https://discord.gg/ehGyEgrNCb">Discord</a> ·
-  <a href="https://x.com/agenticemail">X</a>
+  <a href="https://x.com/Agentic_Email">X</a>
 </p>
 
 ---
